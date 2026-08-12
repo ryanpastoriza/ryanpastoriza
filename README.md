@@ -1,109 +1,158 @@
 # Ryan Pastoriza — Full-Stack Developer
 
-**Accounting systems | E-commerce platforms | Modern web architecture**
+**10+ years building scalable web applications, REST APIs, and real-time systems**  
+**PHP · Laravel 12/13 · Vue 3 · Nuxt 3 · Flutter · WordPress · Docker**
 
-Welcome to my GitHub profile. I build production-grade systems with deep domain expertise in accounting, restaurant operations, and e-commerce. I leverage modern tools and AI-assisted development to deliver clean, scalable solutions.
+Welcome to my GitHub profile. I'm a full-stack developer specializing in Laravel backend architecture, modern Vue/Nuxt frontends, mobile development with Flutter, and WordPress/Elementor customization. I take ownership of projects end-to-end—from architecture and database design through deployment, monitoring, and production support.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. **ProjectSigma-Accounting-API** — Core Expertise
-Production accounting system showcasing manual backend development. Pure PHP/Laravel implementation demonstrating strong domain knowledge in financial systems, GL design, and accounting principles.
+### 1. **ProjectSigma-Accounting-API** — Core Backend Expertise
+Pure PHP/Laravel implementation showcasing manual backend development and accounting domain knowledge. Demonstrates strong architecture in financial systems, GL design, and database optimization.
 
-- **Tech Stack:** PHP 8+, Laravel, PostgreSQL
-- **Focus:** Accounting domain, backend architecture, database modeling
-- **Status:** Active portfolio piece
+- **Tech Stack:** PHP 8.x, Laravel 12, PostgreSQL, REST APIs, OpenAPI
+- **Focus:** Accounting domain expertise, API design, database modeling
+- **Experience:** 10+ years commercial backend development
 
 [View Repository](https://github.com/ryanpastoriza/ProjectSigma-Accounting-API)
 
-### 2. **todo-list-app** — Full-Stack Fundamentals
-Modern full-stack application demonstrating clean architecture, responsive UI, and core development practices.
+### 2. **woosoo-platform** — Production End-to-End System
+Complete restaurant POS & operations platform built end-to-end. Demonstrates full-stack architecture across backend, frontend, mobile, and DevOps.
 
-- **Tech Stack:** React, TypeScript, Node.js, MongoDB
-- **Focus:** Frontend/backend integration, testing, deployment
-- **Status:** Well-documented reference project
+- **Backend:** Laravel 12 KDS (Kitchen Display System) with 9-state order machine, Reverb WebSockets, Sanctum token auth
+- **Frontend:** Vue 3 + Inertia.js admin panel with real-time order sync
+- **Mobile:** Nuxt 3 TypeScript tablet PWA (live at tap-to-order.vercel.app)
+- **IoT/Mobile:** Flutter 3.x + Dart Bluetooth ESC/POS thermal printer relay
+- **DevOps:** Docker deployment pipeline with atomic stages, versioned rollback, health checks
+- **Scale:** Multi-restaurant database integration with legacy POS sync
+- **Status:** Production system managing live restaurant operations
 
-[View Repository](https://github.com/ryanpastoriza/todo-list-app)
+[View Organization](https://github.com/tech-artificer)
 
-### 3. **expert-cosmetic-solutions** — AI-Assisted Modern Development
-WordPress e-commerce platform combining performance optimization, conversion tracking, and modern workflows.
+### 3. **Blockspot.io API** — High-Scale Cryptocurrency Platform
+Production REST API serving 800+ cryptocurrency exchanges and 450+ coins. Demonstrates API design at scale with dual-database architecture, security, and monitoring.
 
-- **Tech Stack:** WordPress (PHP), Elementor, React, JavaScript, GTM, Meta Pixel
-- **Features:** LCP optimization, Consent Mode v2, JSON-LD structured data, WebP delivery
+- **Scale:** 800+ exchange integrations, 450+ coins, automated data feeds
+- **Tech Stack:** Laravel 13, MySQL (dual-DB architecture), Redis, OAuth, rate limiting
+- **API Features:** Versioned routes, auto-generated OpenAPI docs (Dedoc Scramble), HMAC-SHA256 security
+- **Monitoring:** Laravel Pulse with custom metrics dashboard
+- **Status:** Production system processing real-time cryptocurrency data
+
+### 4. **expert-cosmetic-solutions** — WordPress & Elementor Expertise
+Full-stack WordPress e-commerce with advanced customization. Shows WordPress/Elementor mastery, performance optimization, and conversion tracking.
+
+- **Tech Stack:** WordPress (PHP), Elementor (12+ custom widgets, 9 dynamic tags), GTM, Meta Pixel, JSON-LD
+- **Features:** LCP optimization, Consent Mode v2, WebP delivery, live API integrations (Twitter, Reddit, YouTube, Google Trends)
+- **SEO:** Schema.org JSON-LD structured data, canonical URL management
 - **Built With:** Claude AI for architecture & code generation
-- **Status:** Live production site
+- **Status:** Live production site (expertcosmeticsolutions.com.au)
 
 [View Repository](https://github.com/ryanpastoriza/expert-cosmetic-solutions)
 
----
+### 5. **todo-list-app** — Full-Stack Reference Project
+Modern full-stack application demonstrating clean architecture, responsive UI, testing, and deployment practices.
 
-## 🏢 Production Systems
+- **Tech Stack:** React, TypeScript, Node.js, MongoDB
+- **Focus:** Frontend/backend integration, unit testing, CI/CD
+- **Status:** Well-documented reference implementation
 
-### tech-artificer Organization
-Core systems for restaurant/hospitality tech stack:
-
-- **woosoo-platform** — Central orchestration system
-- **woosoo-nexus** — Kitchen Display System (KDS) with real-time order management
-- **tablet-ordering-pwa** — Progressive Web App for customer ordering
-- **woosoo-print-bridge** — Dart/Flutter receipt printing service
-
-[Visit Organization](https://github.com/tech-artificer)
+[View Repository](https://github.com/ryanpastoriza/todo-list-app)
 
 ---
 
 ## 💼 Core Competencies
 
-### Backend
-- **Languages:** PHP 8+, Node.js, Python
-- **Frameworks:** Laravel, Express.js
-- **Databases:** PostgreSQL, MongoDB
-- **Specialty:** Accounting systems, financial GL design, domain-driven architecture
+### Backend (Production-Grade)
+- **PHP 8.x** — 10+ years commercial experience
+- **Laravel 12/13** — Full framework mastery (Reverb, Pulse, Sanctum, queues, migrations, testing)
+- **REST API Design** — Versioning, rate limiting, OAuth, webhooks, OpenAPI documentation
+- **Real-Time Systems** — WebSockets (Laravel Reverb), event broadcasting, live synchronization
+- **Databases** — MySQL optimization & design, PostgreSQL, dual-DB architecture, Redis
+- **CodeIgniter, Cake PHP** — Legacy system maintenance
 
-### Frontend
-- **Frameworks:** React, Vue.js
-- **Languages:** TypeScript, JavaScript (ES6+)
-- **Tools:** Elementor, WordPress
-- **Focus:** Performance, UX, responsive design
+### Frontend (Modern Stack)
+- **Vue 3** — Composition API, state management (Pinia)
+- **Nuxt 3** — SSR, TypeScript strict mode, server routes
+- **React** — Modern hooks, testing with Vitest
+- **Inertia.js** — Laravel + Vue/React integration
+- **Styling** — Tailwind CSS, SCSS, Bootstrap
+- **Performance** — Code splitting, lazy loading, image optimization
+
+### Mobile & IoT
+- **Flutter 3.x & Dart** — Cross-platform mobile apps
+- **Bluetooth Integration** — Thermal printer ESC/POS protocols
+- **PWA** — Offline-first, Workbox, service workers
+- **Responsive Design** — Mobile-first development
+
+### WordPress Ecosystem
+- **Elementor Pro** — Theme & plugin development, custom widgets, dynamic tags
+- **Divi Builder** — Custom theme extensions
+- **WooCommerce** — Full customization, checkout flows, compliance
+- **SEO** — Schema.org JSON-LD, canonical URLs, performance optimization
+- **API Integration** — Custom data sources (Twitter, Reddit, YouTube, GitHub, Google Trends)
 
 ### DevOps & Infrastructure
-- **Tools:** Docker, GitHub Actions, Deployment automation
-- **Services:** AWS, PostgreSQL, Git
-- **Skills:** CI/CD, system monitoring, infrastructure as code
+- **Docker & Docker Compose** — Multi-container orchestration, atomic deployments
+- **GitHub Actions** — CI/CD pipelines, automated testing, versioned rollback
+- **Nginx** — Server configuration, performance tuning
+- **Bash Scripting** — Deployment automation
+- **Raspberry Pi** — IoT deployment and management
+- **Monitoring** — Laravel Pulse, application health checks, performance metrics
 
-### Development Practices
-- **AI-Assisted Development:** Claude, GitHub Copilot integration
-- **Testing:** Unit tests, API testing
-- **Version Control:** Git workflow, PR reviews
-- **Documentation:** READMEs, API docs, code comments
+### Security & Quality
+- **Authentication** — OAuth, Sanctum tokens, JWT, HMAC-SHA256
+- **Rate Limiting** — API throttling, DDoS protection
+- **Testing** — PHPUnit, Pest, Vitest, TDD practices
+- **Code Generation** — Laravel Scramble (OpenAPI), auto-documentation
+- **AI Tooling** — MCP integration, Claude/Copilot assisted development
 
 ---
 
 ## 🎯 What Sets Me Apart
 
-✅ **Domain Expertise:** 5+ years with accounting systems, financial workflows, e-commerce platforms  
-✅ **Modern Tools:** Comfortable with AI coding assistants (Claude, Copilot) for productivity  
-✅ **Production Experience:** Live systems managing real business operations (restaurant ops, e-commerce)  
-✅ **Full-Stack Capability:** End-to-end from database schema to frontend UI  
-✅ **Clean Code:** Well-structured, maintainable, documented repositories  
+✅ **10+ Years Commercial Experience** — Deep expertise across full-stack development  
+✅ **Production Scale** — 800+ exchange API integrations, real-time restaurant operations, e-commerce platforms  
+✅ **End-to-End Ownership** — Architecture → implementation → deployment → monitoring  
+✅ **Real-Time Systems** — WebSocket architecture, event broadcasting, live synchronization  
+✅ **Modern Stack** — Laravel 12/13, Vue 3, Nuxt 3, Flutter 3, TypeScript  
+✅ **Security First** — OAuth, token auth, rate limiting, compliance (FDA/FTC)  
+✅ **DevOps Ready** — Docker, GitHub Actions, atomic deployments, health checks  
+✅ **Blockchain/Crypto** — 800+ cryptocurrency exchange integrations  
+✅ **AI-Assisted Workflow** — Comfortable with Claude, GitHub Copilot for productivity  
+✅ **Well-Documented Code** — Clean architecture, maintainable, built to last  
 
 ---
 
-## 📊 GitHub Stats
+## 📊 Professional Summary
 
-- **Repositories:** 40+ public & private projects
-- **Organizations:** tech-artificer (core production systems)
-- **Languages:** PHP, JavaScript, TypeScript, Python, Dart
-- **Focus Areas:** Accounting, e-commerce, full-stack architecture
+**Current Role:** Full-stack developer on production systems managing real business operations
+
+**Recent Projects:**
+- **Woosoo Platform** (2025-Present) — Complete POS/restaurant ops system with Laravel, Vue 3, Nuxt 3, Flutter, Docker
+- **Blockspot.io** (2019-Present) — Cryptocurrency API platform serving 800+ exchanges, dual-DB architecture, 450+ coins
+- **Dank & Shrooms** (2026) — WooCommerce e-commerce rebuild with Tailwind CSS, SEO audit, regulatory compliance
+- **I-Tul Design** (Jan-May 2025) — Full-stack Laravel, WordPress, WooCommerce, HubSpot integrations
+
+**Organizations:**
+- **tech-artificer** — Production systems for restaurant/hospitality operations
+- **Blockspot.io / VoucherAlarm** — Long-term cryptocurrency data platform
+
+**Education:**
+- Masters of Science in Information Technology (CAR) — Caraga State University
+- Bachelor of Science in Information Technology — AMA Computer Learning Center (2011)
+- Certification of Eligibility — Electronics Data Processing / Computer Programmer (Civil Service Commission, 2019)
 
 ---
 
 ## 📧 Get in Touch
 
 - **Email:** ryanpastoriza@gmail.com
-- **LinkedIn:** [Ryan Pastoriza](https://linkedin.com/in/ryanpastoriza)
-- **Portfolio:** View featured projects above
+- **Phone:** +63-9452230-375
+- **Location:** Butuan City, Philippines
+- **LinkedIn:** [linkedin.com/in/ryanpastoriza-ba0617a3](https://linkedin.com/in/ryanpastoriza-ba0617a3)
 
 ---
 
-**Ready to work together?** I'm available for consulting, contract work, or full-time roles building production systems.
+**Ready to work together?** I'm available for consulting, contract work, or full-time roles building production systems at scale.
